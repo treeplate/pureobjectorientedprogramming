@@ -1,0 +1,63 @@
+Number {}
+
+GetEnd {
+  rr = x.a
+  bool = null
+  while bool null {
+    reserve = x
+    x = x.a
+    while x null {
+      bool = Number
+      x = reserve
+    }
+    i = rr
+    printc
+  }
+}
+
+GetEndM1 {
+  rr = x
+  bool = null
+  while bool null {
+    reserve = x
+    x = x.a
+    t = x.a
+    while t null {
+      bool = Number
+      x = reserve
+      t = Number
+    }
+    i = rr
+    printc
+  }
+}
+
+Add {
+  copier = Copy
+  copier.x = a1
+  copier
+  a1 = copier.x
+  ender = GetEnd
+  ender.x = a1
+  ender
+  aEnd = ender.x 
+  aEnd.a = b1
+  ab = a1
+}
+
+Copy {
+  ge = GetEndM1
+  ge.x = x
+  ge
+  ge.x.a = Number
+}
+
+Main {
+  adder = Add
+  input
+  adder.a1 = o
+  adder.b1 = o
+  adder
+  i = adder.ab
+  printc
+}

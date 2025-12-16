@@ -1,0 +1,7 @@
+Main {
+  while a null {
+    input
+    i = o
+    printc
+  }
+}
